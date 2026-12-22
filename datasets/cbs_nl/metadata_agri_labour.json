@@ -1,0 +1,28 @@
+{
+  "source": "Statistics Netherlands (CBS), StatLine open data",
+  "table_id": "80784ned",
+  "table_title": "Landbouw; arbeidskrachten naar regio",
+  "table_url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/80784ned",
+  "api_url": "https://opendata.cbs.nl/ODataApi/odata/80784ned",
+  "license": "CC BY 4.0 (attribution: Statistics Netherlands / CBS)",
+  "download_date": "2026-12-22",
+  "geography": "Netherlands: country (NL01), 4 landsdelen (LD), 12 provinces (PV), 40 COROP regions (CR)",
+  "years": [
+    2000,
+    2026
+  ],
+  "rows": 4617,
+  "regions": 57,
+  "sex_values": [
+    "total",
+    "male",
+    "female"
+  ],
+  "columns": {
+    "workers_*": "Number of persons working on agricultural holdings (persons); *_total, family_total, farm_heads, spouses, contributing_family, non_family_total, hired_managers, other_regular, irregular.",
+    "labour_volume_awu_*": "Labour volume in annual work units (arbeidsjaareenheden) for the same categories.",
+    "businesses_*": "Number of holdings with the stated type of worker (e.g. businesses_with_farm_heads, businesses_with_spouses)."
+  },
+  "notes": "Source is the annual agricultural census (Landbouwtelling, part of the gecombineerde opgave). Labour data cover April-March before the census. Region is based on the main establishment address of the holding. 2026 figures are provisional, earlier years are final. CBS DataProperties repeats the same nine measure titles for three column blocks; the block order (workers, labour volume in annual work units, number of holdings) follows the table summary and was checked against national values. Sex categories: total, male, female.",
+  "generated_with_script": "datasets/collect_round6_data.py"
+}

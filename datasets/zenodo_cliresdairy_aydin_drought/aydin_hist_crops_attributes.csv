@@ -1,0 +1,153 @@
+fid,ilce_x,il,ilce_lower,ilce_y,Ürün Adı,crop,Üretim Alanı (da),Üretim Miktarı (ton),Verim (Kg/ Da),İl üretimindeki Payı(%),Türkiye Üretimindeki Payı (%)
+1,Kuyucak,Aydın,kuyucak,KUYUCAK,Arpa (Yeşil Ot),barley,3950,10863,2750,6.9,1.91
+2,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Arpa (Yeşil Ot),barley,950,1900,2000,1.2,0.33
+3,Didim,Aydın,didim,DİDİM,Arpa (Yeşil Ot),barley,1750,2975,1700,1.89,0.52
+4,Köşk,Aydın,köşk,KÖŞK,Arpa (Yeşil Ot),barley,150,255,1700,0.16,0.04
+5,Germencik,Aydın,germencik,GERMENCİK,Arpa (Yeşil Ot),barley,10500,16800,1800,10.68,2.94
+6,İncirliova,Aydın,incirliova,İNCİRLİOVA,Arpa (Yeşil Ot),barley,1800,4500,2500,2.86,0.78
+8,Yenipazar,Aydın,yenipazar,YENİPAZAR,Arpa (Yeşil Ot),barley,1000,2000,2000,1.27,0.35
+9,Efeler,Aydın,efeler,EFELER,Arpa (Yeşil Ot),barley,3200,7040,2200,4.47,1.23
+10,Çine,Aydın,çine,ÇİNE,Arpa (Yeşil Ot),barley,21000,46200,2200,29.37,8.09
+11,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Arpa (Yeşil Ot),barley,1200,1440,1200,1.13,0.25
+12,Söke,Aydın,söke,SÖKE,Arpa (Yeşil Ot),barley,25000,40000,1600,25.43,7.01
+13,Karacasu,Aydın,karacasu,KARACASU,Arpa (Yeşil Ot),barley,5300,9540,1800,6.06,1.67
+15,Nazilli,Aydın,nazilli,NAZİLLİ,Arpa (Yeşil Ot),barley,5500,9350,1700,5.94,1.63
+16,Koçarlı,Aydın,koçarlı,KOÇARLI,Arpa (Yeşil Ot),barley,3500,4200,1200,2.67,0.73
+18,Kuyucak,Aydın,kuyucak,KUYUCAK,Yonca (Yeşilot),Clover (Forage & Silage),29750,311631,10475,32.83,1.79
+19,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Yonca (Yeşilot),Clover (Forage & Silage),15200,110200,7250,11.61,0.63
+20,Didim,Aydın,didim,DİDİM,Yonca (Yeşilot),Clover (Forage & Silage),50,400,8000,0.04,0.002
+21,Köşk,Aydın,köşk,KÖŞK,Yonca (Yeşilot),Clover (Forage & Silage),2400,6000,2500,0.63,0.03
+22,Germencik,Aydın,germencik,GERMENCİK,Yonca (Yeşilot),Clover (Forage & Silage),3300,26400,8000,2.78,0.15
+24,Kuşadası,Aydın,kuşadası,KUŞADASI,Yonca (Yeşilot),Clover (Forage & Silage),150,1050,7000,0.11,0.006
+25,Yenipazar,Aydın,yenipazar,YENİPAZAR,Yonca (Yeşilot),Clover (Forage & Silage),8100,56700,7000,5.97,0.32
+26,Efeler,Aydın,efeler,EFELER,Yonca (Yeşilot),Clover (Forage & Silage),12500,100000,8000,10.53,0.57
+27,Çine,Aydın,çine,ÇİNE,Yonca (Yeşilot),Clover (Forage & Silage),7380,51660,7000,5.44,0.29
+28,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Yonca (Yeşilot),Clover (Forage & Silage),550,3850,7000,0.04,0.02
+29,Söke,Aydın,söke,SÖKE,Yonca (Yeşilot),Clover (Forage & Silage),300,2100,7000,0.22,0.01
+31,Buharkent,Aydın,buharkent,BUHARKENT,Yonca (Yeşilot),Clover (Forage & Silage),1000,6000,6000,0.63,0.03
+32,Nazilli,Aydın,nazilli,NAZİLLİ,Yonca (Yeşilot),Clover (Forage & Silage),26300,197250,7500,20.78,1.13
+33,Koçarlı,Aydın,koçarlı,KOÇARLI,Yonca (Yeşilot),Clover (Forage & Silage),2300,5750,2500,0.61,0.03
+34,Sultanhisar,Aydın,sultanhisar,SULTANHİSAR,Yonca (Yeşilot),Clover (Forage & Silage),3200,20800,6500,2.19,0.11
+35,Kuyucak,Aydın,kuyucak,KUYUCAK,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),2142,6962,3250,4.61,0.33
+36,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Korunga (Yeşil Ot),Grasses nes (Forage & Silage),11,17,1545,100.0,0.001
+37,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),3400,10540,3100,6.99,0.5
+38,Didim,Aydın,didim,DİDİM,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),10,36,3600,0.02,0.001
+39,Köşk,Aydın,köşk,KÖŞK,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),900,2700,3000,1.79,0.13
+40,Germencik,Aydın,germencik,GERMENCİK,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),1200,3000,2500,1.99,0.14
+41,İncirliova,Aydın,incirliova,İNCİRLİOVA,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),930,2790,3000,1.85,0.13
+43,Yenipazar,Aydın,yenipazar,YENİPAZAR,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),3800,13300,3500,8.82,0.64
+44,Efeler,Aydın,efeler,EFELER,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),4500,12600,2800,8.35,0.6
+45,Çine,Aydın,çine,ÇİNE,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),15005,42014,2800,37.85,2.02
+46,Karpuzlu,Aydın,karpuzlu,KARPUZLU,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),7360,20608,2800,13.67,0.99
+47,Söke,Aydın,söke,SÖKE,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),4050,12150,3000,8.06,0.58
+48,Karacasu,Aydın,karacasu,KARACASU,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),360,1008,2800,0.66,0.04
+50,Nazilli,Aydın,nazilli,NAZİLLİ,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),3415,13660,4000,9.06,0.65
+51,Koçarlı,Aydın,koçarlı,KOÇARLI,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),3500,4550,1300,3.01,0.21
+52,Sultanhisar,Aydın,sultanhisar,SULTANHİSAR,İtalyan Çimi (Yemlik),Grasses nes (Forage & Silage),1600,4800,3000,3.18,0.23
+53,Kuyucak,Aydın,kuyucak,KUYUCAK,Mısır (Slajlık),Maize for Forage & Silage,27800,119025,4281,8.87,0.43
+54,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Mısır (Hasıl),Maize for Forage & Silage,555,1027,1850,11.46,1.23
+55,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Mısır (Slajlık),Maize for Forage & Silage,36907,173126,4691,12.9,0.63
+56,Didim,Aydın,didim,DİDİM,Mısır (Slajlık),Maize for Forage & Silage,765,3825,5000,0.28,0.01
+57,Köşk,Aydın,köşk,KÖŞK,Mısır (Slajlık),Maize for Forage & Silage,8100,19320,2385,1.43,0.07
+58,Germencik,Aydın,germencik,GERMENCİK,Mısır (Slajlık),Maize for Forage & Silage,5000,36500,5300,2.72,0.13
+59,İncirliova,Aydın,incirliova,İNCİRLİOVA,Mısır (Slajlık),Maize for Forage & Silage,9771,50841,5203,3.78,0.18
+60,Kuşadası,Aydın,kuşadası,KUŞADASI,Mısır (Slajlık),Maize for Forage & Silage,200,1400,7000,0.11,0.005
+61,Yenipazar,Aydın,yenipazar,YENİPAZAR,Mısır (Slajlık),Maize for Forage & Silage,18100,78550,4340,5.85,0.28
+62,Efeler,Aydın,efeler,EFELER,Mısır (Hasıl),Maize for Forage & Silage,80,190,2375,2.12,0.22
+63,Efeler,Aydın,efeler,EFELER,Mısır (Slajlık),Maize for Forage & Silage,41500,220000,5301,16.39,0.8
+64,Çine,Aydın,çine,ÇİNE,Mısır (Hasıl),Maize for Forage & Silage,528,1114,2110,12.43,1.33
+65,Çine,Aydın,çine,ÇİNE,Mısır (Slajlık),Maize for Forage & Silage,38933,222032,5703,16.54,0.81
+66,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Mısır (Hasıl),Maize for Forage & Silage,1060,2500,2358,27.91,2.99
+67,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Mısır (Slajlık),Maize for Forage & Silage,16020,98590,6154,7.34,0.36
+68,Söke,Aydın,söke,SÖKE,Mısır (Hasıl),Maize for Forage & Silage,1700,3740,2200,41.75,4.48
+69,Söke,Aydın,söke,SÖKE,Mısır (Slajlık),Maize for Forage & Silage,10200,49230,4826,3.66,0.18
+70,Karacasu,Aydın,karacasu,KARACASU,Mısır (Slajlık),Maize for Forage & Silage,5450,22950,4211,1.71,0.08
+71,Buharkent,Aydın,buharkent,BUHARKENT,Mısır (Slajlık),Maize for Forage & Silage,250,1325,5300,0.09,0.004
+72,Nazilli,Aydın,nazilli,NAZİLLİ,Mısır (Hasıl),Maize for Forage & Silage,140,385,2750,4.29,0.46
+73,Nazilli,Aydın,nazilli,NAZİLLİ,Mısır (Slajlık),Maize for Forage & Silage,31370,160356,5112,11.95,0.59
+74,Koçarlı,Aydın,koçarlı,KOÇARLI,Mısır (Slajlık),Maize for Forage & Silage,12700,59850,4703,4.46,0.22
+75,Sultanhisar,Aydın,sultanhisar,SULTANHİSAR,Mısır (Slajlık),Maize for Forage & Silage,6800,34800,5118,2.59,0.12
+76,Kuyucak,Aydın,kuyucak,KUYUCAK,Yulaf (Yeşil Ot),oats,7875,21656,2750,27.03,4.52
+77,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Yulaf (Yeşil Ot),oats,8500,33150,3900,41.38,0.69
+80,Germencik,Aydın,germencik,GERMENCİK,Yulaf (Yeşil Ot),oats,60,102,1700,0.12,0.002
+81,İncirliova,Aydın,incirliova,İNCİRLİOVA,Yulaf (Yeşil Ot),oats,54,135,2500,0.16,0.002
+83,Yenipazar,Aydın,yenipazar,YENİPAZAR,Yulaf (Yeşil Ot),oats,3000,6000,2000,7.49,0.12
+84,Efeler,Aydın,efeler,EFELER,Yulaf (Yeşil Ot),oats,950,1900,2000,2.37,0.03
+85,Çine,Aydın,çine,ÇİNE,Yulaf (Yeşil Ot),oats,810,2025,2500,2.52,0.04
+86,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Yulaf (Yeşil Ot),oats,4820,8676,1800,10.83,0.18
+88,Karacasu,Aydın,karacasu,KARACASU,Yulaf (Yeşil Ot),oats,2000,5000,2500,6.24,0.1
+89,Buharkent,Aydın,buharkent,BUHARKENT,Yulaf (Yeşil Ot),oats,130,260,2000,0.32,0.005
+92,Sultanhisar,Aydın,sultanhisar,SULTANHİSAR,Yulaf (Yeşil Ot),oats,600,1200,2000,1.49,0.02
+93,Kuyucak,Aydın,kuyucak,KUYUCAK,Bezelye (Yemlik),"Peas, Green",1955,4203,2150,18.28,0.96
+94,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Bezelye (Yemlik),"Peas, Green",360,810,2250,3.52,0.18
+95,Didim,Aydın,didim,DİDİM,Bezelye (Yemlik),"Peas, Green",153,398,2601,1.73,0.09
+96,Köşk,Aydın,köşk,KÖŞK,Bezelye (Yemlik),"Peas, Green",10,20,2000,0.08,0.004
+97,Germencik,Aydın,germencik,GERMENCİK,Bezelye (Yemlik),"Peas, Green",23,58,2522,0.25,0.01
+98,İncirliova,Aydın,incirliova,İNCİRLİOVA,Bezelye (Yemlik),"Peas, Green",250,450,1800,1.95,0.1
+100,Yenipazar,Aydın,yenipazar,YENİPAZAR,Bezelye (Yemlik),"Peas, Green",5,10,2000,0.04,0.002
+101,Efeler,Aydın,efeler,EFELER,Bezelye (Yemlik),"Peas, Green",700,1400,2000,6.09,0.32
+102,Çine,Aydın,çine,ÇİNE,Bezelye (Yemlik),"Peas, Green",405,1013,2501,4.4,0.23
+103,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Bezelye (Yemlik),"Peas, Green",170,340,2000,1.47,0.07
+104,Söke,Aydın,söke,SÖKE,Bezelye (Yemlik),"Peas, Green",5000,12500,2500,54.39,2.87
+107,Nazilli,Aydın,nazilli,NAZİLLİ,Bezelye (Yemlik),"Peas, Green",295,590,2000,2.56,0.13
+108,Koçarlı,Aydın,koçarlı,KOÇARLI,Bezelye (Yemlik),"Peas, Green",500,1000,2000,4.35,0.22
+109,Sultanhisar,Aydın,sultanhisar,SULTANHİSAR,Bezelye (Yemlik),"Peas, Green",75,188,2507,0.81,0.04
+110,Kuyucak,Aydın,kuyucak,KUYUCAK,Çavdar (Yeşil Ot),Rye Grass (Forage & Silage),23,56,2433,4.51,0.03
+120,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Çavdar (Yeşil Ot),Rye Grass (Forage & Silage),440,748,1700,60.37,0.45
+122,Karacasu,Aydın,karacasu,KARACASU,Çavdar (Yeşil Ot),Rye Grass (Forage & Silage),150,345,2300,27.84,0.21
+123,Buharkent,Aydın,buharkent,BUHARKENT,Çavdar (Yeşil Ot),Rye Grass (Forage & Silage),50,90,1800,7.26,0.05
+127,Kuyucak,Aydın,kuyucak,KUYUCAK,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,50,200,4000,1.54,0.12
+128,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,300,1170,3900,9.04,0.7
+131,Germencik,Aydın,germencik,GERMENCİK,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,235,705,3000,5.45,0.42
+132,İncirliova,Aydın,incirliova,İNCİRLİOVA,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,200,600,3000,4.64,0.36
+134,Yenipazar,Aydın,yenipazar,YENİPAZAR,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,560,1400,2500,10.82,0.84
+135,Efeler,Aydın,efeler,EFELER,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,950,3325,3500,25.71,2.01
+137,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,18,63,3500,0.48,0.03
+138,Söke,Aydın,söke,SÖKE,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,150,450,3000,3.48,0.27
+141,Nazilli,Aydın,nazilli,NAZİLLİ,Sorgum (Yeşil Ot),Sorghum for Forage & Silage,830,2324,2800,17.97,1.41
+144,Kuyucak,Aydın,kuyucak,KUYUCAK,Triticale (Yeşil Ot),Triticale,4950,14108,2850,13.23,1.11
+145,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Triticale,Triticale,320,182,569,62.0,0.05
+146,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Triticale (Yeşil Ot),Triticale,9610,26428,2750,24.8,2.07
+147,Didim,Aydın,didim,DİDİM,Triticale (Yeşil Ot),Triticale,450,810,1800,0.76,0.06
+148,Köşk,Aydın,köşk,KÖŞK,Triticale (Yeşil Ot),Triticale,450,900,2000,0.84,0.07
+149,Germencik,Aydın,germencik,GERMENCİK,Triticale (Yeşil Ot),Triticale,900,1980,2200,1.85,0.15
+150,İncirliova,Aydın,incirliova,İNCİRLİOVA,Triticale (Yeşil Ot),Triticale,820,2460,3000,2.3,0.19
+152,Yenipazar,Aydın,yenipazar,YENİPAZAR,Triticale (Yeşil Ot),Triticale,750,1500,2000,1.41,0.11
+153,Efeler,Aydın,efeler,EFELER,Triticale (Yeşil Ot),Triticale,750,2025,2700,1.9,0.15
+154,Çine,Aydın,çine,ÇİNE,Triticale,Triticale,220,111,505,37.88,0.03
+155,Çine,Aydın,çine,ÇİNE,Triticale (Yeşil Ot),Triticale,14450,36125,2500,33.9,2.83
+157,Söke,Aydın,söke,SÖKE,Triticale (Yeşil Ot),Triticale,850,2550,3000,2.39,0.21
+158,Karacasu,Aydın,karacasu,KARACASU,Triticale (Yeşil Ot),Triticale,850,2295,2700,2.15,0.18
+160,Nazilli,Aydın,nazilli,NAZİLLİ,Triticale (Yeşil Ot),Triticale,5350,13375,2500,12.55,1.04
+161,Koçarlı,Aydın,koçarlı,KOÇARLI,Triticale (Yeşil Ot),Triticale,400,800,2000,0.75,0.06
+162,Sultanhisar,Aydın,sultanhisar,SULTANHİSAR,Triticale (Yeşil Ot),Triticale,400,1200,3000,1.12,0.09
+163,Kuyucak,Aydın,kuyucak,KUYUCAK,Adi Fiğ (Yeşil Ot),Vetches,2130,5432,2550,2.67,0.26
+164,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Adi Fiğ (Yeşil Ot),Vetches,2000,3300,1650,1.62,0.15
+165,Bozdoğan,Aydın,bozdoğan,BOZDOĞAN,Macar Fiğ (Yeşil Ot),Vetches,250,425,1700,12.85,0.05
+166,Didim,Aydın,didim,DİDİM,Adi Fiğ (Yeşil Ot),Vetches,16000,28000,1750,13.77,1.35
+167,Köşk,Aydın,köşk,KÖŞK,Adi Fiğ (Yeşil Ot),Vetches,850,1360,1600,0.66,0.06
+168,Germencik,Aydın,germencik,GERMENCİK,Adi Fiğ (Yeşil Ot),Vetches,4900,8330,1700,4.09,0.4
+169,Germencik,Aydın,germencik,GERMENCİK,Macar Fiğ (Yeşil Ot),Vetches,1800,2880,1600,87.14,0.34
+170,İncirliova,Aydın,incirliova,İNCİRLİOVA,Adi Fiğ (Yeşil Ot),Vetches,3200,5440,1700,2.67,0.26
+171,Kuşadası,Aydın,kuşadası,KUŞADASI,Adi Fiğ (Yeşil Ot),Vetches,115,288,2504,0.14,0.01
+172,Yenipazar,Aydın,yenipazar,YENİPAZAR,Adi Fiğ (Yeşil Ot),Vetches,5100,8160,1600,4.01,0.39
+173,Efeler,Aydın,efeler,EFELER,Adi Fiğ (Yeşil Ot),Vetches,14000,28000,2000,13.77,1.35
+174,Çine,Aydın,çine,ÇİNE,Adi Fiğ (Yeşil Ot),Vetches,1150,2300,2000,1.13,0.11
+175,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Adi Fiğ (Yeşil Ot),Vetches,100,170,1700,0.08,0.008
+176,Söke,Aydın,söke,SÖKE,Adi Fiğ (Yeşil Ot),Vetches,55000,110000,2000,54.11,5.3
+177,Karacasu,Aydın,karacasu,KARACASU,Adi Fiğ (Yeşil Ot),Vetches,2470,5187,2100,2.55,0.25
+178,Buharkent,Aydın,buharkent,BUHARKENT,Adi Fiğ (Yeşil Ot),Vetches,380,304,800,0.14,0.01
+179,Nazilli,Aydın,nazilli,NAZİLLİ,Adi Fiğ (Yeşil Ot),Vetches,5850,15795,2700,7.76,0.76
+180,Koçarlı,Aydın,koçarlı,KOÇARLI,Adi Fiğ (Yeşil Ot),Vetches,10000,4250,850,2.09,0.21
+181,Sultanhisar,Aydın,sultanhisar,SULTANHİSAR,Adi Fiğ (Yeşil Ot),Vetches,2850,4988,1750,2.45,0.24
+182,Kuyucak,Aydın,kuyucak,KUYUCAK,Buğday (Hasıl/Yeşil Ot),wheat,55,155,2818,0.15,0.04
+184,Didim,Aydın,didim,DİDİM,Buğday (Hasıl/Yeşil Ot),wheat,1000,2000,2000,2.05,0.57
+185,Köşk,Aydın,köşk,KÖŞK,Buğday (Hasıl/Yeşil Ot),wheat,4800,8640,1800,8.89,2.47
+186,Germencik,Aydın,germencik,GERMENCİK,Buğday (Hasıl/Yeşil Ot),wheat,1000,1800,2000,1.85,0.51
+187,İncirliova,Aydın,incirliova,İNCİRLİOVA,Buğday (Hasıl/Yeşil Ot),wheat,3254,8135,2500,8.37,2.32
+189,Yenipazar,Aydın,yenipazar,YENİPAZAR,Buğday (Hasıl/Yeşil Ot),wheat,2500,5000,2000,5.14,1.43
+190,Efeler,Aydın,efeler,EFELER,Buğday (Hasıl/Yeşil Ot),wheat,17000,39100,2300,40.27,11.19
+191,Çine,Aydın,çine,ÇİNE,Buğday (Hasıl/Yeşil Ot),wheat,1200,3000,2500,3.08,0.85
+192,Karpuzlu,Aydın,karpuzlu,KARPUZLU,Buğday (Hasıl/Yeşil Ot),wheat,150,270,1800,0.27,0.07
+193,Söke,Aydın,söke,SÖKE,Buğday (Hasıl/Yeşil Ot),wheat,10700,18190,1700,18.73,5.21
+197,Koçarlı,Aydın,koçarlı,KOÇARLI,Buğday (Hasıl/Yeşil Ot),wheat,7200,10800,1500,11.12,3.09

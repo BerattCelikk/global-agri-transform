@@ -1,0 +1,72 @@
+{
+  "source": "Zenodo",
+  "doi": "10.5281/zenodo.18752450",
+  "url": "https://zenodo.org/records/18752450",
+  "title": "Agricultural Exposure Dataset for Drought Risk Assessment – District-Level Crop Production and Dairy Farm Distribution in Aydın Province, Türkiye (CliResDairy)",
+  "license": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "publication_date": "2026",
+  "creators": [
+    "CERİT, HEDİYE",
+    "Karaman, Cagri Hasan",
+    "Koç, Engin",
+    "Elif İrem",
+    "Demir, Nusret",
+    "Cattle Breeders' Association of Aydin"
+  ],
+  "descriptions": [
+    {
+      "description": "This dataset provides the agricultural exposure component used in the Agricultural Drought Risk Assessment for Aydın Province, Türkiye, developed under the CLIMAAX  project.\n\nFile: historical_crop_yields_district_level.zip\n\n\n\nContains district-level agricultural statistics for fodder crops relevant to dairy production, including:\n\nCrop type\n\nHistorical yield (kg per decare)\n\nTotal production (tonnes)\n\nDistrict identifiers\n\n\nFile: dairy_locations.geojson\n\n\n\nGeospatial dataset of dairy farm member locations within Aydın Province.\n\nThis dataset represents livestock infrastructure exposed to potential reductions in fodder availability under drought conditions.\n\n\naydin_boundary.geojson – Provincial boundary\n\naydin_districts.gpkg – District (ilçe) boundaries",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "download_date": "2026-12-22",
+  "files": [
+    {
+      "key": "historical_crop_yields_district_level.zip",
+      "size": 22251418
+    },
+    {
+      "key": "aydin_districts.gpkg",
+      "size": 1732608
+    },
+    {
+      "key": "dairy_locations.geojson",
+      "size": 931122
+    },
+    {
+      "key": "aydin_boundary.geojson",
+      "size": 188774
+    },
+    {
+      "key": "aydin_hist_crops_attributes.csv",
+      "size": 15285
+    },
+    {
+      "key": "dairy_locations.csv",
+      "size": 185837
+    }
+  ],
+  "contents": {
+    "historical_crop_yields_district_level.zip": "12 GeoPackages: merged district crop layer (198 rows, 17 districts) plus 11 crop layers (barley, clover, grasses, maize forage, oats, peas, rye grass, sorghum, triticale, vetches, wheat) with production area (decare), production (tonnes), yield (kg/decare) and share in province/Turkey production.",
+    "aydin_districts.gpkg": "17 district boundaries (layer ilce_sinirlari).",
+    "dairy_locations.geojson": "3,674 dairy farm member point locations in 17 districts (district, village, lat, lon).",
+    "aydin_boundary.geojson": "Aydin province boundary (1 feature)."
+  },
+  "rows": {
+    "merged_crop_rows_total": 198,
+    "merged_crop_rows_with_data": 152,
+    "merged_crop_empty_placeholders": 46,
+    "dairy_farm_points": 3674,
+    "dairy_points_without_coordinates": 24,
+    "districts": 17
+  },
+  "notes": "Crop GeoPackage layers have no year column; the zip name calls the data historical but the files provide one set of values per district and crop. Check the linked CLIMAAX/source publication for the reference year. The merged layer has 198 rows; 46 of them are empty placeholder rows and were left out of the CSV export (the GPKG keeps them). Column names are Turkish in the source and kept in the CSV. Dairy point file has 3,674 points; 24 points have no coordinates in the source GeoJSON and are kept with empty latitude/longitude."
+}

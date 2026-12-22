@@ -1,0 +1,17 @@
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+lightgbm==4.7.0
+tigramite==5.2.10.1
+xarray==2026.9.0
+netCDF4==1.7.5.1.post1
+pyarrow==26.0.1
+cdsapi==0.7.7
+matplotlib==3.11.2
+Pillow==13.0.0
+rasterio==1.5.2
+shapely==2.2.0
+reportlab==5.1.2
+# Python 3.12.10 (CPython, Windows); QGIS 3.44.15 LTR for make_fig1_qgis.py and make_fig9_qgis.py (PyQGIS)

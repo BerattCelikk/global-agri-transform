@@ -1,0 +1,81 @@
+CROP_41.5_26.4 done
+CROP_38.6_27.0 done
+CROP_40.3_33.8 done
+CROP_39.1_31.7 done
+CROP_37.3_35.9 done
+CROP_36.6_37.6 done
+CROP_37.1_39.6 done
+CROP_38.0_39.9 done
+CROP_39.1_30.0 done
+CROP_38.1_29.9 done
+CROP_39.5_30.8 done
+CROP_39.7_33.1 done
+CROP_39.1_35.3 done
+CROP_40.5_35.1 done
+CROP_38.9_41.3 done
+CROP_38.8_38.3 done
+CROP_39.3_37.0 done
+CROP_39.1_36.4 done
+CROP_40.0_41.8 done
+CROP_39.1_42.5 done
+FORE_36.2_29.7 done
+FORE_39.9_26.5 done
+FORE_41.7_32.9 done
+FORE_41.6_32.5 done
+FORE_40.8_37.8 done
+FORE_37.0_36.3 done
+FORE_40.8_38.9 done
+FORE_40.8_40.2 done
+FORE_37.7_29.0 done
+FORE_38.0_28.6 done
+FORE_37.5_31.0 done
+FORE_41.0_32.1 done
+FORE_37.6_36.3 done
+FORE_36.3_35.9 done
+FORE_41.2_41.9 done
+FORE_40.6_39.3 done
+FORE_39.5_35.8 done
+FORE_40.4_37.9 done
+FORE_40.7_40.6 done
+FORE_40.3_39.3 done
+GRAS_39.3_26.3 done
+GRAS_38.5_29.0 done
+GRAS_39.9_31.8 done
+GRAS_39.7_30.4 done
+GRAS_41.0_34.9 done
+GRAS_36.7_36.8 done
+GRAS_37.3_41.4 done
+GRAS_37.6_40.1 done
+GRAS_37.2_29.8 done
+GRAS_36.6_29.7 done
+GRAS_37.6_32.3 done
+GRAS_37.1_32.6 done
+GRAS_37.7_37.7 done
+GRAS_38.3_37.4 done
+GRAS_37.9_38.2 done
+GRAS_38.1_39.1 done
+GRAS_40.1_36.9 done
+GRAS_37.9_37.0 done
+GRAS_41.1_42.7 done
+GRAS_40.4_43.3 done
+
+points analysed: 60, skipped: 0
+
+=== B_primary, linear+lightgbm: per class and h (unweighted summary of point estimates)
+                n_points  median_theta  share_negative  share_p_lt_005
+lc_class    h                                                         
+cropland    1         20      -0.00020            0.90            0.70
+            2         20      -0.00030            0.95            0.90
+            4         20      -0.00026            0.90            0.65
+            8         20      -0.00021            0.95            0.55
+            12        20      -0.00023            1.00            0.45
+forest      1         20      -0.00058            1.00            0.85
+            2         20      -0.00061            1.00            0.90
+            4         20      -0.00049            0.95            0.85
+            8         20      -0.00040            0.80            0.65
+            12        20      -0.00029            0.80            0.50
+grass_shrub 1         20      -0.00030            0.95            0.85
+            2         20      -0.00037            1.00            0.95
+            4         20      -0.00026            1.00            0.80
+            8         20      -0.00019            1.00            0.50
+            12        20      -0.00025            0.85            0.65

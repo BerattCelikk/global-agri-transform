@@ -1,0 +1,61 @@
+{
+  "persistentId": "doi:10.13130/RD_UNIMI/CAKM7U",
+  "doi": "https://doi.org/10.13130/RD_UNIMI/CAKM7U",
+  "license": {
+    "name": "CC0 1.0",
+    "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+    "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+    "rightsIdentifier": "CC0-1.0",
+    "rightsIdentifierScheme": "SPDX",
+    "schemeUri": "https://spdx.org/licenses/",
+    "languageCode": "en"
+  },
+  "download_date": "2026-12-22",
+  "files": [
+    {
+      "filename": "MEDWATERICE DMP_CS7_Bafra Valley_AWD10_2020.xlsx",
+      "size": 74505,
+      "id": 206724
+    },
+    {
+      "filename": "MEDWATERICE DMP_CS7_Bafra Valley_AWD15_2020.xlsx",
+      "size": 84939,
+      "id": 206725
+    },
+    {
+      "filename": "MEDWATERICE DMP_CS7_Bafra Valley_AWD5_2020.xlsx",
+      "size": 73211,
+      "id": 206723
+    },
+    {
+      "filename": "MEDWATERICE DMP_CS7__Bafra Valley CF_2020.xlsx",
+      "size": 106036,
+      "id": 206729
+    },
+    {
+      "filename": "MEDWATERICE DMP_CS7_Bafra Valley_DI 1,75 x Epan_2020.xlsx",
+      "size": 992144,
+      "id": 206726
+    },
+    {
+      "filename": "MEDWATERICE DMP_CS7_Bafra Valley_DI 2 X Epan_2020.xlsx",
+      "size": 71549,
+      "id": 206730
+    },
+    {
+      "filename": "MEDWATERICE_EXPERIMENTAL LAYOUT_CS7_TURKEY_2020 .pdf",
+      "size": 142366,
+      "id": 206727
+    },
+    {
+      "filename": "README FILE CS7_BAFRA VALLEY_TURKEY_2020.txt",
+      "size": 5370,
+      "id": 214158
+    },
+    {
+      "filename": "Variety Characteristics-CS7-2020.pdf",
+      "size": 101171,
+      "id": 206728
+    }
+  ]
+}

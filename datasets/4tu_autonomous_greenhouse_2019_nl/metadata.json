@@ -1,0 +1,17 @@
+{
+  "title": "Autonomous Greenhouse Challenge, Second Edition (2019)",
+  "source": "4TU.ResearchData / Wageningen University & Research (Bleiswijk, Netherlands)",
+  "doi": "10.4121/uuid:88d22c60-21b3-4ea8-90db-20249a5be2a7",
+  "url": "https://data.4tu.nl/articles/dataset/Autonomous_Greenhouse_Challenge_Second_Edition_2019_/12764777",
+  "license": "CC0 1.0",
+  "download_date": "2026-12-22",
+  "content": "Six-month cherry tomato production (cv. Axiany) in six 96 m2 glasshouse compartments (5 teams + reference grower) in Bleiswijk, 2019-2020: 5-minute greenhouse climate, outside weather, slab/root-zone sensors (GrodanSens), irrigation and drain (Resources), production, tomato quality, lab analysis, crop parameters, economics and ReadMe.",
+  "files": [
+    "AutonomousGreenhouseChallenge_edition2.7z",
+    "data_extracted/Weather/Weather.csv",
+    "data_extracted/Reference/*.csv",
+    "data_extracted/<team>/*.csv",
+    "data_extracted/ReadMe.pdf",
+    "data_extracted/Economics.pdf"
+  ]
+}

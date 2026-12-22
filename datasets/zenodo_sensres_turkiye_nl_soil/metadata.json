@@ -1,0 +1,15 @@
+{
+  "title": "SensRes dataset for downscaling soil maps - Turkiye and Netherlands subsets",
+  "source": "Zenodo / EJP SOIL project (SensRes)",
+  "doi": "10.5281/zenodo.14161809",
+  "url": "https://zenodo.org/records/14161809",
+  "license": "CC BY 4.0",
+  "download_date": "2026-12-22",
+  "content": "Soil observations and sensor/remote-sensing data from agricultural fields in Turkiye (five observation text files around 80 samples each: cihanbeyli, kadinhani, karapinar, karatay, Cum; plus Tr_Cum.csv) and the Netherlands (three fields at Plassteeg, 11-17 samples each). Soil files include clay, silt, sand, saturation, pH, EC, CaCO3 and SOC; also Sentinel-2/EMI/drone rasters and field shapefiles.",
+  "files": [
+    "SensRes_Turkey.zip",
+    "SensRes_The_Netherlands.zip",
+    "turkey/",
+    "nl/"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "source": "Rijksdienst voor Ondernemend Nederland (RVO), Basisregistratie Gewaspercelen (BRP), via PDOK",
+  "dataset": "BRP Gewaspercelen 2025 (definitief), reference date 15 May 2025",
+  "url": "https://www.pdok.nl/introductie/-/article/basisregistratie-gewaspercelen-brp-",
+  "ogc_api_url": "https://api.pdok.nl/rvo/gewaspercelen/ogc/v1",
+  "ogc_items_url": "https://api.pdok.nl/rvo/gewaspercelen/ogc/v1/collections/brpgewas/items",
+  "license": "Public Domain Mark 1.0 (open data, RVO/PDOK); attribution to RVO and PDOK recommended",
+  "download_date": "2026-12-22",
+  "areas": {
+    "wageningen": {
+      "label": "Wageningen area (Gelderland)",
+      "bbox_lonlat": [
+        5.62,
+        51.94,
+        5.72,
+        52.0
+      ],
+      "parcels": 2698,
+      "categories": {
+        "Landschapselement": 1160,
+        "Grasland": 971,
+        "Bouwland": 487,
+        "Natuurterrein": 75,
+        "Overige": 4,
+        "Braakland": 1
+      },
+      "years": [
+        "2025"
+      ],
+      "geojson_file": "brp_wageningen_2025.geojson"
+    },
+    "lelystad": {
+      "label": "Lelystad area (Flevoland)",
+      "bbox_lonlat": [
+        5.42,
+        52.47,
+        5.52,
+        52.53
+      ],
+      "parcels": 422,
+      "categories": {
+        "Grasland": 155,
+        "Landschapselement": 140,
+        "Bouwland": 111,
+        "Natuurterrein": 16
+      },
+      "years": [
+        "2025"
+      ],
+      "geojson_file": "brp_lelystad_2025.geojson"
+    }
+  },
+  "rows": 3120,
+  "files": {
+    "brp_wageningen_2025.geojson": "Parcel polygons in the Wageningen area (WGS84 lon/lat).",
+    "brp_lelystad_2025.geojson": "Parcel polygons in the Lelystad area (WGS84 lon/lat).",
+    "brp_parcels_wageningen_lelystad_2025.csv": "Parcel attributes with approximate centroid and area."
+  },
+  "notes": "Data are a bounding-box subset of the national BRP 2025 file, not the whole of the Netherlands. Parcels are declared agricultural parcels and include grassland, arable land, nature areas and landscape elements. Data were fetched from the PDOK OGC API Features with cursor paging (limit 1000 per page); the WFS service had a page limit and dropped some parcels after CRS reprojection, so it was not used. GeoJSON coordinates are WGS84 lon/lat (CRS84). Approximate parcel area and centroid were calculated from polygon rings with a local equirectangular projection (about 0.1% error); holes are subtracted from the area but not from the centroid. Crop names and categories are in Dutch.",
+  "generated_with_script": "datasets/collect_round6_data.py"
+}

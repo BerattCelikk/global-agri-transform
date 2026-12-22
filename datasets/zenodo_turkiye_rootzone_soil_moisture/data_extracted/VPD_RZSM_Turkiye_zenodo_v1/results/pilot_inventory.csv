@@ -1,0 +1,7 @@
+site,start,end,n_hours,dup,n_nan,acc_tp,acc_ssrd,acc_sf
+ARDAHAN_GRASS_p0,1958-01-01 00:00:00+00:00,2024-12-31 23:00:00+00:00,587328,0,0,looks_hourly,looks_hourly,looks_hourly
+HARRAN_CROP_IRR_p0,1958-01-01 00:00:00+00:00,2024-12-31 23:00:00+00:00,587328,0,0,looks_hourly,looks_hourly,looks_accumulated
+KONYA_CROP_p0,1958-01-01 00:00:00+00:00,2024-12-31 23:00:00+00:00,587328,0,0,looks_hourly,looks_hourly,looks_hourly
+TOROS_FOREST_p0,1958-01-01 00:00:00+00:00,2024-12-31 23:00:00+00:00,587328,0,0,looks_hourly,looks_hourly,looks_hourly
+TRAKYA_CROP_p0,1958-01-01 00:00:00+00:00,2024-12-31 23:00:00+00:00,587328,0,0,looks_hourly,looks_hourly,looks_hourly
+YENICE_FOREST_p0,1958-01-01 00:00:00+00:00,2024-12-31 23:00:00+00:00,587328,0,0,looks_hourly,looks_hourly,looks_hourly

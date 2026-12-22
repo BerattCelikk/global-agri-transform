@@ -1,0 +1,196 @@
+{
+  "source": "Open-Meteo Historical Weather API (ERA5 reanalysis)",
+  "url": "https://open-meteo.com/",
+  "download_date": "2026-12-22",
+  "variables": [
+    "temperature_2m_mean",
+    "temperature_2m_max",
+    "temperature_2m_min",
+    "precipitation_sum",
+    "et0_fao_evapotranspiration",
+    "soil_moisture_0_to_7cm_mean",
+    "soil_moisture_7_to_28cm_mean",
+    "soil_moisture_28_to_100cm_mean",
+    "shortwave_radiation_sum",
+    "wind_speed_10m_max",
+    "relative_humidity_2m_mean"
+  ],
+  "locations": [
+    {
+      "country": "TUR",
+      "location": "Ankara",
+      "requested_lat": 39.9334,
+      "requested_lon": 32.8597,
+      "grid_lat": 40.0,
+      "grid_lon": 32.75,
+      "elevation_m": 883.0,
+      "rows": 2557,
+      "file": "tur_ankara_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Konya",
+      "requested_lat": 37.8746,
+      "requested_lon": 32.4932,
+      "grid_lat": 37.75,
+      "grid_lon": 32.5,
+      "elevation_m": 1020.0,
+      "rows": 2557,
+      "file": "tur_konya_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Sanliurfa",
+      "requested_lat": 37.1674,
+      "requested_lon": 38.7955,
+      "grid_lat": 37.25,
+      "grid_lon": 38.75,
+      "elevation_m": 526.0,
+      "rows": 2557,
+      "file": "tur_sanliurfa_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Adana",
+      "requested_lat": 37.0,
+      "requested_lon": 35.3213,
+      "grid_lat": 37.0,
+      "grid_lon": 35.25,
+      "elevation_m": 28.0,
+      "rows": 2557,
+      "file": "tur_adana_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Izmir",
+      "requested_lat": 38.4237,
+      "requested_lon": 27.1428,
+      "grid_lat": 38.5,
+      "grid_lon": 27.25,
+      "elevation_m": 8.0,
+      "rows": 2557,
+      "file": "tur_izmir_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Antalya",
+      "requested_lat": 36.8969,
+      "requested_lon": 30.7133,
+      "grid_lat": 37.0,
+      "grid_lon": 30.75,
+      "elevation_m": 53.0,
+      "rows": 2557,
+      "file": "tur_antalya_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Bursa",
+      "requested_lat": 40.1885,
+      "requested_lon": 29.061,
+      "grid_lat": 40.25,
+      "grid_lon": 29.0,
+      "elevation_m": 196.0,
+      "rows": 2557,
+      "file": "tur_bursa_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Kayseri",
+      "requested_lat": 38.7312,
+      "requested_lon": 35.4787,
+      "grid_lat": 38.75,
+      "grid_lon": 35.5,
+      "elevation_m": 1051.0,
+      "rows": 2557,
+      "file": "tur_kayseri_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Diyarbakir",
+      "requested_lat": 37.9144,
+      "requested_lon": 40.2306,
+      "grid_lat": 38.0,
+      "grid_lon": 40.25,
+      "elevation_m": 669.0,
+      "rows": 2557,
+      "file": "tur_diyarbakir_daily_2019-2025.csv"
+    },
+    {
+      "country": "TUR",
+      "location": "Samsun",
+      "requested_lat": 41.2867,
+      "requested_lon": 36.33,
+      "grid_lat": 41.25,
+      "grid_lon": 36.25,
+      "elevation_m": 34.0,
+      "rows": 2557,
+      "file": "tur_samsun_daily_2019-2025.csv"
+    },
+    {
+      "country": "NLD",
+      "location": "Wageningen",
+      "requested_lat": 51.9692,
+      "requested_lon": 5.6654,
+      "grid_lat": 52.0,
+      "grid_lon": 5.75,
+      "elevation_m": 11.0,
+      "rows": 2557,
+      "file": "nld_wageningen_daily_2019-2025.csv"
+    },
+    {
+      "country": "NLD",
+      "location": "Lelystad",
+      "requested_lat": 52.5185,
+      "requested_lon": 5.4714,
+      "grid_lat": 52.5,
+      "grid_lon": 5.5,
+      "elevation_m": -1.0,
+      "rows": 2557,
+      "file": "nld_lelystad_daily_2019-2025.csv"
+    },
+    {
+      "country": "NLD",
+      "location": "Emmeloord",
+      "requested_lat": 52.7108,
+      "requested_lon": 5.7486,
+      "grid_lat": 52.75,
+      "grid_lon": 5.75,
+      "elevation_m": -2.0,
+      "rows": 2557,
+      "file": "nld_emmeloord_daily_2019-2025.csv"
+    },
+    {
+      "country": "NLD",
+      "location": "Leeuwarden",
+      "requested_lat": 53.2012,
+      "requested_lon": 5.7999,
+      "grid_lat": 53.25,
+      "grid_lon": 5.75,
+      "elevation_m": 7.0,
+      "rows": 2557,
+      "file": "nld_leeuwarden_daily_2019-2025.csv"
+    },
+    {
+      "country": "NLD",
+      "location": "Maastricht",
+      "requested_lat": 50.8514,
+      "requested_lon": 5.691,
+      "grid_lat": 50.75,
+      "grid_lon": 5.75,
+      "elevation_m": 52.0,
+      "rows": 2557,
+      "file": "nld_maastricht_daily_2019-2025.csv"
+    },
+    {
+      "country": "NLD",
+      "location": "Naaldwijk",
+      "requested_lat": 51.992,
+      "requested_lon": 4.209,
+      "grid_lat": 52.0,
+      "grid_lon": 4.25,
+      "elevation_m": 3.0,
+      "rows": 2557,
+      "file": "nld_naaldwijk_daily_2019-2025.csv"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+indicator_code,indicator_name,country,country_iso3,year,value
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2005,4.79950456727048
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2006,7.6838924775995
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2007,10.5516088591726
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2008,9.34691338827554
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2009,8.2752685928862
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2010,7.31720343961972
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2011,6.74074472664658
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2012,6.16441331378618
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2013,5.50985061701667
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2014,7.33347833179272
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2015,9.09696641386782
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2016,11.0743801652893
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2017,12.5398570643211
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2018,13.9989029072957
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2019,16.3419198590929
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2020,17.6323403786271
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2021,18.9266004415011
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2022,20.2871396895787
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2023,21.5751525235718
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Netherlands,NLD,2024,21.6231239577543
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2000,7.64099903653746
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2001,8.55789884788127
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2002,8.51053500339839
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2003,8.62611947642949
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2004,8.50764377578258
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2005,8.50496082284162
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2006,8.65828661744005
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2007,8.87482597139603
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2008,8.96170952405296
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2009,9.01030556911927
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2010,8.98697836563109
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2011,9.18503412032316
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2012,8.93587106517041
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2013,9.30692553939047
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2014,9.14561394407844
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2015,9.31493346476097
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2016,10.0918388645377
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2017,10.2755241808029
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2018,10.1714195016137
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2019,10.8574610244989
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2020,11.6995921826174
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2021,11.9798366982593
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2022,12.1269577413574
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2023,12.4676065097958
+AG.LND.IRIG.AG.ZS,Agricultural irrigated land (% of total agricultural land),Turkiye,TUR,2024,12.7173913043478
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2000,1.049925918
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2001,0.599030782
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2002,0.549786514
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2003,1.607222341
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2004,0.802944129
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2005,0.647574194
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2006,1.078038289
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2007,0.656686973
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2008,0.669549058
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2009,0.859278169
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2010,1.117113817
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2011,1.099204596
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2012,0.561399582
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2013,1.084409458
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2014,0.927265184
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2015,1.259095449
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2016,0.953461126
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2017,1.512089134
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2018,3.734147487
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2019,3.015446129
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2020,3.698531182
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2021,1.054928333
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Netherlands,NLD,2022,3.219295516
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2000,80.01016002
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2001,81.34795137
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2002,78.72648838
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2003,76.25328456
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2004,83.14692564
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2005,83.25921599
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2006,83.36565563
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2007,84.34563374
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2008,80.93311116
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2009,85.81425898
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2010,85.74575205
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2011,86.14732379
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2012,86.0631797
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2013,85.86292337
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2014,85.1881474
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2015,86.70670725
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2016,87.57174127
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2017,87.04548235
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2018,87.11795908
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2019,87.27539872
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2020,86.90255025
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2021,100.0
+ER.H2O.FWAG.ZS,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Turkiye,TUR,2022,86.92701174
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2000,43.9843513731
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2001,49.3730621073
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2002,61.29
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2003,64.35
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2004,68.52
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2005,81.0
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2006,83.7
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2007,85.82
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2008,87.42
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2009,89.63
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2010,90.72
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2011,91.4199957622
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2012,92.8599923595
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2013,93.9564
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2014,91.6666666667
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2015,91.724137931
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2016,90.4109589041
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2017,93.1972789116
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2018,91.8918918919
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2019,93.288590604
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2020,91.33333333
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2021,92.05298013
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2022,92.51968504
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2023,97.00680272
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Netherlands,NLD,2024,97.00679779
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2000,3.7616850351
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2001,5.1894814608
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2002,11.38
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2003,12.33
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2004,14.58
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2005,15.46
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2006,18.24
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2007,28.63
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2008,34.37
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2009,36.4
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2010,39.82
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2011,43.0657104309
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2012,45.13
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2013,46.25
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2014,51.0373665522
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2015,53.7449791424
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2016,58.3477340146
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2017,64.6846176835
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2018,71.0427608434
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2019,73.9767022872
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2020,77.6695605
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2021,81.40843745
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2022,83.43716576
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2023,85.96074155
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2024,87.3078767
+IT.NET.USER.ZS,Individuals using the Internet (% of population),Turkiye,TUR,2025,89.77024003
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2000,3.28289746129152
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2001,3.12209090477473
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2002,2.93636517584597
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2003,3.04062987792843
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2004,3.31299947157566
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2005,3.70135014514891
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2006,3.33925595069523
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2007,3.21492179285906
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2008,2.72054308540874
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2009,3.00246569064987
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2010,2.76984071824323
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2011,2.72606251910729
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2012,2.65715615246898
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2013,2.18670322673616
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2014,2.29610722801036
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2015,2.23642780577583
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2016,2.19257165723739
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2017,2.22472155518779
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2018,2.05594941559686
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2019,2.0101474461133
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2020,2.05038103102265
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2021,2.14689767197521
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2022,1.84526703405779
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2023,1.81273534650406
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2024,1.74627745051382
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Netherlands,NLD,2025,1.70416434849209
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2000,34.5627038720382
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2001,36.1225483899779
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2002,33.5004524942635
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2003,32.498450061555
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2004,27.7551771733255
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2005,24.4026215551137
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2006,22.7896056265476
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2007,22.24131439534
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2008,22.4412019453167
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2009,21.7915429760761
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2010,22.4925355881987
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2011,22.9217284270958
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2012,22.3508091104442
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2013,21.7295159344578
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2014,21.222512872229
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2015,20.5502429665069
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2016,19.6510699696138
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2017,19.5336685744718
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2018,18.5875285525291
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2019,18.2798017789929
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2020,17.7174904432592
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2021,17.1660738349434
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2022,15.6680732596853
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2023,14.6426868701889
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2024,14.5510565552189
+SL.AGR.EMPL.ZS,Employment in agriculture (% of total employment) (modeled ILO estimate),Turkiye,TUR,2025,14.2199829949572
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2000,5.191
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2001,4.325
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2002,4.54
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2003,6.529
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2004,7.913
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2005,11.538
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2006,9.759
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2007,9.098
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2008,8.315
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2009,9.87
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2010,10.765
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2011,9.777
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2012,11.454
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2013,12.942
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2014,12.529
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2015,11.104
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2016,10.64
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2017,8.716
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2018,7.046
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2019,6.606
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2020,8.879
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2021,9.335
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2022,7.647
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2023,8.272
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2024,8.778
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Netherlands,NLD,2025,8.833
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2000,12.944
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2001,16.048
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2002,18.944
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2003,20.253
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2004,20.333
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2005,19.685
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2006,18.89
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2007,19.807
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2008,20.304
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2009,25.093
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2010,21.578
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2011,18.208
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2012,17.342
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2013,18.442
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2014,17.698
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2015,18.299
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2016,19.369
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2017,20.469
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2018,20.011
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2019,25.039
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2020,24.919
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2021,22.36
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2022,19.289
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2023,17.306
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2024,16.287
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",Turkiye,TUR,2025,16.042
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2000,21.5173171572919
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2001,19.8159421347879
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2002,19.1914724773831
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2003,18.6988691121418
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2004,17.749046860241
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2005,16.4951050274839
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2006,15.3467719641455
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2007,14.5910768500274
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2008,14.3850417535513
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2009,13.7776820367329
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2010,12.6497209752871
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2011,11.9940795027427
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2012,11.4657537608667
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2013,10.8250007629395
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2014,10.1635212902835
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2015,9.7212262785379
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2016,9.4196760547223
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2017,8.8780299323398
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2018,7.39375275989561
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2019,6.1101971143521
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2020,5.7467722234065
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2021,5.3705216779685
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2022,5.01438222658641
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2023,4.6778317907871
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2024,4.3603482920664
+SP.RUR.TOTL.ZS,Rural population (% of total population),Netherlands,NLD,2025,4.06140965188089
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2000,41.0293879993597
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2001,40.1277538582684
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2002,39.2614657270577
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2003,38.4154939346742
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2004,37.5611518826738
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2005,36.6697529726126
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2006,35.7126106060464
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2007,34.6610381845313
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2008,33.486349109623
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2009,32.1598567828777
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2010,30.6528746058513
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2011,28.9971276471666
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2012,26.2211319765676
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2013,21.4781631615304
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2014,16.3975149255567
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2015,12.7832892027463
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2016,11.8979041418224
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2017,11.9679527282714
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2018,11.8344250423827
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2019,11.3381847142876
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2020,11.0696885034778
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2021,10.8237951846761
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2022,10.9618835449219
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2023,10.9781553203879
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2024,10.6556877126113
+SP.RUR.TOTL.ZS,Rural population (% of total population),Turkiye,TUR,2025,10.505939997814

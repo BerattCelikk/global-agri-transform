@@ -1,0 +1,16 @@
+{
+  "title": "Atmospheric Dryness and Root-Zone Soil Moisture across T\u00fcrkiye: processed site series, results and code",
+  "source": "Zenodo (Version 1, built 2026-12-04)",
+  "doi": "10.5281/zenodo.24845973",
+  "url": "https://zenodo.org/records/24845973",
+  "license": "CC BY 4.0 (third-party terms in NOTES_ATTRIBUTION.md apply to derived data)",
+  "download_date": "2026-12-22",
+  "content": "66 sites (60 analysis + 6 pilot) across Turkiye with weekly ERA5-Land series 1958-2024 (T, Td, Tmax, VPD, radiation, precipitation, wind, SM1-SM4, RZSM) and daily ESA CCI soil moisture 1978-2024, plus site metadata, result tables, figures, code and data dictionary (COLUMNS.md).",
+  "files": [
+    "VPD_RZSM_Turkiye_zenodo_v1.zip",
+    "data_extracted/VPD_RZSM_Turkiye_zenodo_v1/",
+    "README.md",
+    "COLUMNS.md",
+    "NOTES_ATTRIBUTION.md"
+  ]
+}

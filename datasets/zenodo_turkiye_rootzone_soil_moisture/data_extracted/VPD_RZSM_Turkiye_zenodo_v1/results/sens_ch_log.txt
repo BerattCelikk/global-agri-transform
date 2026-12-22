@@ -1,0 +1,79 @@
+﻿CROP_41.5_26.4 done
+CROP_38.6_27.0 done
+CROP_40.3_33.8 done
+CROP_39.1_31.7 done
+CROP_37.3_35.9 done
+CROP_36.6_37.6 done
+CROP_37.1_39.6 done
+CROP_38.0_39.9 done
+CROP_39.1_30.0 done
+CROP_38.1_29.9 done
+CROP_39.5_30.8 done
+CROP_39.7_33.1 done
+CROP_39.1_35.3 done
+CROP_40.5_35.1 done
+CROP_38.9_41.3 done
+CROP_38.8_38.3 done
+CROP_39.3_37.0 done
+CROP_39.1_36.4 done
+CROP_40.0_41.8 done
+CROP_39.1_42.5 done
+FORE_36.2_29.7 done
+FORE_39.9_26.5 done
+FORE_41.7_32.9 done
+FORE_41.6_32.5 done
+FORE_40.8_37.8 done
+FORE_37.0_36.3 done
+FORE_40.8_38.9 done
+FORE_40.8_40.2 done
+FORE_37.7_29.0 done
+FORE_38.0_28.6 done
+FORE_37.5_31.0 done
+FORE_41.0_32.1 done
+FORE_37.6_36.3 done
+FORE_36.3_35.9 done
+FORE_41.2_41.9 done
+FORE_40.6_39.3 done
+FORE_39.5_35.8 done
+FORE_40.4_37.9 done
+FORE_40.7_40.6 done
+FORE_40.3_39.3 done
+GRAS_39.3_26.3 done
+GRAS_38.5_29.0 done
+GRAS_39.9_31.8 done
+GRAS_39.7_30.4 done
+GRAS_41.0_34.9 done
+GRAS_36.7_36.8 done
+GRAS_37.3_41.4 done
+GRAS_37.6_40.1 done
+GRAS_37.2_29.8 done
+GRAS_36.6_29.7 done
+GRAS_37.6_32.3 done
+GRAS_37.1_32.6 done
+GRAS_37.7_37.7 done
+GRAS_38.3_37.4 done
+GRAS_37.9_38.2 done
+GRAS_38.1_39.1 done
+GRAS_40.1_36.9 done
+GRAS_37.9_37.0 done
+GRAS_41.1_42.7 done
+GRAS_40.4_43.3 done
+
+theta/SE match with batch1_dml_E1B.csv: 240/240
+ h         learner       class  n_sites  n_negative  n_significant  RV_median  RV_min  RV_alpha_median  RV_alpha_min  R2yd_median  R2_D_P_t_median  R2_Y_P_t_median  P_t_k1_sign_overturned  P_t_k1_sig_overturned  P_t_k1_undefined  P_t_k2_sign_overturned  P_t_k2_sig_overturned  P_t_k2_undefined  P_t_k3_sign_overturned  P_t_k3_sig_overturned  P_t_k3_undefined  R2_D_RZSM_lag1_median  R2_Y_RZSM_lag1_median  RZSM_lag1_k1_sign_overturned  RZSM_lag1_k1_sig_overturned  RZSM_lag1_k1_undefined  RZSM_lag1_k2_sign_overturned  RZSM_lag1_k2_sig_overturned  RZSM_lag1_k2_undefined  RZSM_lag1_k3_sign_overturned  RZSM_lag1_k3_sig_overturned  RZSM_lag1_k3_undefined
+ 2     elastic_net         all       60          51             48     0.0846  0.0023           0.0538           0.0       0.0078           0.0032           0.1782                      15                      8                 0                      21                      5                 0                      27                      4                 0                 0.0012                 0.1052                             8                            2                       0                            12                            6                       0                            17                            4                       0
+ 2     elastic_net    cropland       20          14             14     0.0694  0.0023           0.0380           0.0       0.0052           0.0020           0.2700                       7                      3                 0                       9                      1                 0                      10                      1                 0                 0.0017                 0.1350                             4                            1                       0                             7                            3                       0                             9                            1                       0
+ 2     elastic_net      forest       20          20             18     0.0960  0.0148           0.0655           0.0       0.0101           0.0034           0.1228                       4                      3                 0                       5                      1                 0                       8                      0                 0                 0.0012                 0.0662                             1                            0                       0                             1                            0                       0                             1                            1                       0
+ 2     elastic_net grass_shrub       20          17             16     0.0831  0.0061           0.0522           0.0       0.0075           0.0064           0.1742                       4                      2                 0                       7                      3                 0                       9                      3                 0                 0.0011                 0.1224                             3                            1                       0                             4                            3                       0                             7                            2                       0
+ 2 linear+lightgbm         all       60          59             55     0.0870  0.0041           0.0562           0.0       0.0082           0.0032           0.1782                      10                     11                 0                      17                      5                 0                      24                      7                 0                 0.0012                 0.1052                             3                            6                       0                             6                            8                       0                             9                           10                       0
+ 2 linear+lightgbm    cropland       20          19             18     0.0867  0.0072           0.0559           0.0       0.0082           0.0020           0.2700                       2                      6                 0                       6                      1                 0                       7                      2                 0                 0.0017                 0.1350                             2                            4                       0                             3                            5                       0                             6                            5                       0
+ 2 linear+lightgbm      forest       20          20             18     0.0836  0.0294           0.0526           0.0       0.0076           0.0034           0.1228                       4                      4                 0                       6                      2                 0                       9                      1                 0                 0.0012                 0.0662                             0                            0                       0                             0                            1                       0                             0                            4                       0
+ 2 linear+lightgbm grass_shrub       20          20             19     0.0892  0.0041           0.0585           0.0       0.0087           0.0064           0.1742                       4                      1                 0                       5                      2                 0                       8                      4                 0                 0.0011                 0.1224                             1                            2                       0                             3                            2                       0                             3                            1                       0
+ 4     elastic_net         all       60          52             44     0.0659  0.0052           0.0343           0.0       0.0046           0.0033           0.0934                      10                      5                 0                      18                      9                 0                      23                     12                 0                 0.0013                 0.0388                             5                            2                       0                             9                            4                       0                            16                            7                       0
+ 4     elastic_net    cropland       20          14             13     0.0537  0.0101           0.0218           0.0       0.0030           0.0020           0.1570                       5                      2                 0                       7                      4                 0                      10                      3                 0                 0.0018                 0.0706                             3                            1                       0                             6                            3                       0                             9                            3                       0
+ 4     elastic_net      forest       20          19             16     0.0705  0.0108           0.0391           0.0       0.0053           0.0032           0.0367                       1                      2                 0                       4                      4                 0                       5                      3                 0                 0.0013                 0.0186                             0                            0                       0                             0                            0                       0                             1                            2                       0
+ 4     elastic_net grass_shrub       20          19             15     0.0699  0.0052           0.0385           0.0       0.0052           0.0064           0.1010                       4                      1                 0                       7                      1                 0                       8                      6                 0                 0.0011                 0.0485                             2                            1                       0                             3                            1                       0                             6                            2                       0
+ 4 linear+lightgbm         all       60          57             46     0.0581  0.0010           0.0263           0.0       0.0036           0.0033           0.0934                      11                     12                 0                      22                     16                 0                      30                     16                 0                 0.0013                 0.0388                             3                            2                       0                             7                            7                       0                            13                           15                       0
+ 4 linear+lightgbm    cropland       20          18             13     0.0559  0.0067           0.0240           0.0       0.0033           0.0020           0.1570                       3                      2                 0                       8                      5                 0                      11                      5                 0                 0.0018                 0.0706                             3                            0                       0                             5                            1                       0                             8                            4                       0
+ 4 linear+lightgbm      forest       20          19             17     0.0583  0.0010           0.0265           0.0       0.0036           0.0032           0.0367                       3                      7                 0                       7                      5                 0                       8                      4                 0                 0.0013                 0.0186                             0                            1                       0                             1                            3                       0                             1                            5                       0
+ 4 linear+lightgbm grass_shrub       20          20             16     0.0572  0.0146           0.0254           0.0       0.0035           0.0064           0.1010                       5                      3                 0                       7                      6                 0                      11                      7                 0                 0.0011                 0.0485                             0                            1                       0                             1                            3                       0                             4                            6                       0
