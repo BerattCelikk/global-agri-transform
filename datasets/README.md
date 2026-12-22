@@ -63,6 +63,11 @@ soil moisture, climate adaptation, rural youth). Datasets removed in the
 - `zenodo_wsap_soil_temperature/` - Projected daily air and soil temperature
   (5-100 cm, 2030/2050/2070/2090, RCP4.5 and RCP8.5) for Siverek and Birecik,
   Southeastern Anatolia, Turkiye (CC BY 4.0)
+- `fao_aquastat/` - FAO AQUASTAT irrigation areas by province for Turkiye
+  (area equipped/actually irrigated by groundwater, surface water and
+  non-conventional sources, ~2008; XLS plus derived CSV)
+- `tuik/` - TÜİK youth NEET by age group and sex 2020-2025 and provincial
+  labour-force indicators 2023 (XLS plus derived CSV)
 - `collect_additional_data.py` - script for the first 2026-12-22 additions
   (Open-Meteo, KNMI, World Bank, Eurostat, Amersfoort)
 - `collect_round2_data.py` - script for the round 2 additions (MEDWATERICE
@@ -655,7 +660,41 @@ in the workbook. Relevance: directly Turkiye (Southeastern Anatolia Project
 region, Sanliurfa); future soil temperature for climate adaptation and
 irrigation planning.
 
-## 22. Relevance audit after the cleanup (checked 2026-12-22)
+## 22. FAO AQUASTAT - irrigation areas by province, Turkiye (fao_aquastat/)
+
+Source: FAO AQUASTAT, Global Map of Irrigation Areas, country page for
+Turkiye.
+URL: https://www.fao.org/aquastat/en/geospatial-information/global-maps-irrigated-areas/irrigation-by-country/country/TUR/index.html
+Files: `TUR_gmia.xls` (original) and
+`turkey_irrigation_areas_by_province.csv` (82 rows: 81 provinces + Turkiye
+total).
+License: FAO data; download date 2026-12-22.
+Content: area equipped for irrigation (ha) and area actually irrigated (ha)
+by province, split by groundwater, surface water and non-conventional sources.
+Turkiye total: 5,215,144 ha equipped, 3,415,144 ha actually irrigated.
+Relevance: Turkiye irrigation extent and water-source mix; useful for
+irrigation potential and water-use context.
+
+## 23. TÜİK - Turkish youth NEET and provincial labour force (tuik/)
+
+Source: Turkish Statistical Institute (TÜİK) Data Portal.
+URLs: https://veriportali.tuik.gov.tr (Labour Force Statistics 2025,
+NEET by age groups; provincial labour-force indicators 2023)
+Files:
+- `tuik_neet_youth_age_2020-2025.xls` and derived
+  `tuik_neet_youth_age_2020-2025.csv` (54 rows: 3 sexes x 3 age groups x
+  6 years).
+- `tuik_labour_force_province_2023.xls` and derived
+  `tuik_labour_force_province_2023.csv` (82 rows: 81 provinces + Turkiye
+  total).
+License: TÜİK open data; download date 2026-12-22.
+Content: NEET counts and rates for ages 15-24, 15-29 and 15-34 by sex
+(2020-2025); provincial labour-force participation, employment and
+unemployment rates with 95% confidence intervals (2023).
+Relevance: Turkiye-side youth labour-market baseline by age and sex;
+regional (NUTS3/province) participation, employment and unemployment.
+
+## 24. Relevance audit after the cleanup (checked 2026-12-22)
 
 All datasets kept in `datasets/` are about Turkiye/Netherlands and the project
 themes (smart/sustainable agriculture, irrigation, soil moisture, climate
@@ -780,8 +819,27 @@ Turkiye and Netherlands (2019-2024 overlap). Cleaned outputs are written to
   (tomato irrigation). Soil moisture is covered by DANS Twente, Open-Meteo
   and the Turkiye root-zone/CCI series instead.
 - CY-Bench (Zenodo): 14.4 GB, skipped (too large).
-- IrrEM eastern Mediterranean irrigation maps (Zenodo 17574601): 8.1 GB total,
-  skipped (too large). Only the GAP maps (55.8 MB zip) were downloaded.
+- IrrEM eastern Mediterranean irrigation maps (Zenodo 17574601): see the
+  candidate list below (8.1 GB total; only the GAP maps, 55.8 MB, were
+  downloaded).
+
+Additional candidates found online but not downloaded (2026-12-22):
+- IrrEM eastern Mediterranean irrigation maps (Zenodo 17574601): 8.1 GB
+  total, 30 m, 2000-2025; too large. The GAP subset (55.8 MB) is kept.
+- ESA CCI Soil Moisture v9.2: global daily, 0.25 deg, 2002-2024; about 15 GB.
+  Only Turkiye/Netherlands subsets would be needed; not downloaded.
+- Copernicus Soil Water Index: global daily, 0.1 deg, 2007-present; large and
+  account-gated.
+- CORINE Land Cover 2018 (Copernicus): 100 m raster, Europe, 125 MB; could be
+  added later for crop/land-use context.
+- ISMN soil moisture (global, in-situ): free but requires registration.
+- KNMI ECAD soil water content (CC BY 4.0): European daily soil moisture from
+  weather observations; requires a free KNMI API key.
+- Cabauw 10-minute soil moisture (Netherlands, KNMI, CC BY 4.0): available via
+  data.overheid.nl; not downloaded.
+- TÜİK agricultural employment by sector and NEET by NUTS1: available on the
+  TÜİK Data Portal; only national NEET and provincial labour-force indicators
+  were downloaded here.
 
 These gaps are partly covered by the soil-moisture and ET datasets kept above
 (Open-Meteo ET0, KNMI EV24, DANS Twente, Turkiye root-zone/CCI series).
