@@ -286,16 +286,20 @@ photos and field campaign data. Only a selected subset is stored here:
   5-40 cm (455,904 rows; 80 cm column is empty for this station).
 - `ITCSM_01_fg.csv`: quality flags for station 1.
 - `ITCSM_Hupsel_cd.csv`: calibrated series for Hupsel, 2017-2020, 5-80 cm
-  (140,259 rows, fewer valid measurements).
+  (140,256 rows, fewer valid measurements).
 - `Twente_network_locations.ods`: station coordinates.
 - Field campaign files (2015-2017, gravimetric and theta probe) and readme PDF.
 
-File format: CSV with 18 comment lines, then header on line 19, units on
-line 20, data from line 21. Read with
-`pd.read_csv(f, skiprows=20, names=[...])`. Missing values are -99.999
-(moisture) and -99.9 (temperature). Station 1 check: 5 cm moisture valid
-380,186 values, range 0.023-0.628 m3/m3, mean 0.282. Other stations are
-available from the DOI.
+File format: CSV with comment lines, then header, units and data. Station 1
+files have 18 comment lines: header on line 19, units on line 20, data from
+line 21 (read with `pd.read_csv(f, skiprows=20, names=[...])`).
+`ITCSM_Hupsel_cd.csv` has 21 comment lines: data starts on line 24
+(`skiprows=23`). Missing values are -99.999 (moisture) and -99.9
+(temperature). Station 1 check: 5 cm moisture valid 380,186 values, range
+0.023-0.628 m3/m3, mean 0.282. Hupsel check: 140,256 rows; 5 cm moisture
+valid 106,321 values, range -0.02-0.251 m3/m3, mean 0.030 (negative minimum
+likely calibration noise; filter before use). Other stations are available
+from the DOI.
 
 Relevance: directly Netherlands; real in-situ soil moisture/temperature
 sensor profiles in an agricultural rural region (grassland/maize).
